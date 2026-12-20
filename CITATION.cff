@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the published article below."
+title: "CDOH-policy-implementation"
+authors:
+  - family-names: Allen
+    given-names: Luke
+  - family-names: Wigley
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0001-9181-0129"
+  - family-names: Holmer
+    given-names: Hampus
+repository-code: "https://github.com/drlukeallen/CDOH-policy-implementation"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Assessing the association between Corporate Financial Influence and implementation of policies to tackle commercial determinants of non-communicable diseases: a cross-sectional analysis of 172 countries"
+  authors:
+    - family-names: Allen
+      given-names: Luke
+    - family-names: Wigley
+      given-names: Simon
+      orcid: "https://orcid.org/0000-0001-9181-0129"
+    - family-names: Holmer
+      given-names: Hampus
+  journal: "Social Science & Medicine"
+  volume: 297
+  pages: 114825
+  year: 2022
+  doi: "10.1016/j.socscimed.2022.114825"
