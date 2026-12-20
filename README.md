@@ -19,6 +19,7 @@ This directory contains the datasets, Stata replication code, and online appendi
 | `cfii_sem_results.xls` | `.xls` | Compiled _Corporate Financial Influence Index_ (CFII) results workbook. |
 | `comm_imp_panel.dta` | `.dta` | Panel data for the policy-implementation regression models. |
 | `comm_imp_code.do` | `.do` | Stata code to reproduce all regression models and reported estimates. |
+| `LICENSE` | — | Creative Commons Attribution 4.0 International (CC BY 4.0) license. |[cite: 7]
 
 ## Replication Notes
 
@@ -27,7 +28,7 @@ This directory contains the datasets, Stata replication code, and online appendi
 
 ## License & Citation
 
-**Permissions:** Data and code are freely available for academic and non-commercial reuse, provided that the authors and the original article are cited.
+This repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (see `LICENSE`), matching the open-access license of the published article; unrestricted use, distribution, and reproduction in any medium are permitted provided the original article below is properly cited[cite: 7].
 
 ```bibtex
 @article{allen2022assessing,
